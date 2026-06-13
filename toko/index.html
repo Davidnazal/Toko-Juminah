@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="TOKO JUMINAH - Toko Eceran dan Grosir terpercaya. Harga bersaing, produk lengkap, pelayanan ramah." />
+  <meta name="keywords" content="toko juminah, grosir, eceran, sembako, kebutuhan rumah tangga" />
+  <title>TOKO JUMINAH | Toko Eceran & Grosir Terpercaya</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="shortcut icon" type="image/png" href="images/logo.png" />
+  <link rel="apple-touch-icon" href="images/logo.png" />
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header id="navbar" class="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="navbar__logo" id="logo-link">
+        <div class="logo-icon">
+          <img src="images/logo.png" alt="Logo Toko Juminah" class="logo-icon-img" />
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">TOKO JUMINAH</span>
+          <span class="logo-sub">Eceran & Grosir</span>
+        </div>
+      </a>
+
+      <nav class="navbar__menu" id="nav-menu">
+        <a href="#home" class="nav-link" id="nav-home">Beranda</a>
+        <a href="#about" class="nav-link" id="nav-about">Tentang Kami</a>
+        <a href="#layanan" class="nav-link" id="nav-layanan">Layanan</a>
+        <a href="#galeri" class="nav-link" id="nav-galeri">Galeri</a>
+        <a href="#kontak" class="nav-link" id="nav-kontak">Kontak</a>
+      </nav>
+
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="home" class="hero">
+    <!-- Slider hanya tampil di mobile sebagai background -->
+    <div class="hero__slider" id="hero-slider">
+      <div class="hero__slide active">
+        <img src="images/luar.png" alt="Tampak Luar Toko Juminah" />
+      </div>
+      <div class="hero__slide">
+        <img src="images/dalam.png" alt="Suasana Dalam Toko Juminah" />
+      </div>
+    </div>
+    <div class="hero__bg-overlay"></div>
+
+    <div class="hero__content container">
+      <!-- Kolom kiri: teks -->
+      <div class="hero__text">
+        <div class="hero__badge" id="hero-badge">⭐ Terpercaya Sejak Bertahun-tahun</div>
+        <h1 class="hero__title" id="hero-title">
+          Selamat Datang di<br />
+          <span class="hero__title--highlight">TOKO JUMINAH</span>
+        </h1>
+        <p class="hero__subtitle" id="hero-subtitle">
+          Pusat belanja eceran &amp; grosir kebutuhan sehari-hari.<br />
+          Harga bersaing, produk lengkap, pelayanan ramah.
+        </p>
+        <div class="hero__cta" id="hero-cta">
+          <a href="#layanan" class="btn btn--primary" id="btn-layanan">Lihat Layanan</a>
+          <a href="https://wa.me/6288239904788?text=Halo%20Toko%20Juminah%2C%20saya%20ingin%20bertanya"
+            class="btn btn--outline" id="btn-kontak" target="_blank" rel="noopener">Hubungi Kami 💬</a>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero__stats" id="hero-stats">
+          <div class="stat-card" id="stat-produk">
+            <span class="stat-card__number" data-target="500">0</span>
+            <span class="stat-card__plus">+</span>
+            <span class="stat-card__label">Produk Tersedia</span>
+          </div>
+          <div class="stat-card" id="stat-pelanggan">
+            <span class="stat-card__number" data-target="1000">0</span>
+            <span class="stat-card__plus">+</span>
+            <span class="stat-card__label">Pelanggan Puas</span>
+          </div>
+          <div class="stat-card" id="stat-tahun">
+            <span class="stat-card__number" data-target="10">0</span>
+            <span class="stat-card__plus">+</span>
+            <span class="stat-card__label">Tahun Berdiri</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kolom kanan: gambar (desktop only) -->
+      <div class="hero__img-side" id="hero-img-side">
+        <img src="images/luar.png" alt="Tampak Luar Toko Juminah" class="hero__side-img" />
+        <div class="hero__img-badge">
+          <span>🛒</span>
+          <span>Toko Juminah</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll" id="scroll-down" aria-label="Scroll ke bawah">
+      <div class="scroll-arrow"></div>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-header" id="about-header">
+        <span class="section-tag">Tentang Kami</span>
+        <h2 class="section-title">Kenapa Pilih <span class="text-accent">Toko Juminah</span>?</h2>
+        <p class="section-desc">Kami hadir sebagai solusi belanja terlengkap dan terjangkau untuk kebutuhan harian Anda.
+        </p>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__image-wrap" id="about-image">
+          <img src="images/dalam.png" alt="Interior Toko Juminah" class="about__img" />
+          <div class="about__badge-float" id="about-badge">
+            <span class="badge-icon">✅</span>
+            <span>Terpercaya &amp; Berkualitas</span>
+          </div>
+        </div>
+
+        <div class="about__content" id="about-content">
+          <p class="about__lead">
+            <strong>TOKO JUMINAH</strong> adalah toko eceran dan grosir yang menyediakan berbagai kebutuhan
+            rumah tangga, sembako, makanan ringan, minuman, dan kebutuhan sehari-hari lainnya.
+          </p>
+          <p class="about__body">
+            Berlokasi strategis dan mudah dijangkau, kami berkomitmen memberikan pengalaman belanja yang
+            menyenangkan dengan harga yang kompetitif — baik untuk pembelian satuan (eceran) maupun
+            dalam jumlah besar (grosir).
+          </p>
+
+          <!-- Alamat Toko -->
+          <div class="about__address" id="about-address">
+            <div class="address-icon">📍</div>
+            <div class="address-body">
+              <strong>Alamat Toko</strong>
+              <p>Belakang Pegadaian Sapuran, Rt.3/Rw.1/ Puntuksari,<br />Sapuran, Wonosobo</p>
+            </div>
+          </div>
+
+          <ul class="about__features" id="about-features">
+            <li class="feature-item" id="feature-1">
+              <div class="feature-icon">🏪</div>
+              <div>
+                <strong>Lengkap &amp; Variatif</strong>
+                <p>Ratusan jenis produk pilihan tersedia setiap hari.</p>
+              </div>
+            </li>
+            <li class="feature-item" id="feature-2">
+              <div class="feature-icon">💰</div>
+              <div>
+                <strong>Harga Terjangkau</strong>
+                <p>Harga eceran dan grosir yang bersaing di pasaran.</p>
+              </div>
+            </li>
+            <li class="feature-item" id="feature-3">
+              <div class="feature-icon">😊</div>
+              <div>
+                <strong>Pelayanan Ramah</strong>
+                <p>Kami selalu siap melayani dengan sepenuh hati.</p>
+              </div>
+            </li>
+            <li class="feature-item" id="feature-4">
+              <div class="feature-icon">📦</div>
+              <div>
+                <strong>Stok Selalu Tersedia</strong>
+                <p>Produk diperbarui secara berkala agar selalu lengkap.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LAYANAN SECTION ========== -->
+  <section id="layanan" class="section layanan">
+    <div class="container">
+      <div class="section-header" id="layanan-header">
+        <span class="section-tag">Layanan Kami</span>
+        <h2 class="section-title">Apa yang Kami <span class="text-accent">Tawarkan</span>?</h2>
+        <p class="section-desc">Kami menyediakan berbagai jenis layanan untuk memenuhi kebutuhan belanja Anda.</p>
+      </div>
+
+      <div class="layanan__grid" id="layanan-grid">
+
+        <div class="service-card" id="service-eceran">
+          <div class="service-card__icon">🛒</div>
+          <h3 class="service-card__title">Penjualan Eceran</h3>
+          <p class="service-card__desc">
+            Belanja kebutuhan harian dalam jumlah satuan. Cocok untuk kebutuhan rumah tangga sehari-hari
+            dengan harga yang tetap terjangkau.
+          </p>
+          <ul class="service-card__list">
+            <li>Sembako &amp; Bahan Makanan</li>
+            <li>Minuman &amp; Snack</li>
+            <li>Produk Kebersihan</li>
+            <li>Kebutuhan Rumah Tangga</li>
+          </ul>
+        </div>
+
+        <div class="service-card service-card--featured" id="service-grosir">
+          <div class="service-card__badge">⭐ Unggulan</div>
+          <div class="service-card__icon">📦</div>
+          <h3 class="service-card__title">Penjualan Grosir</h3>
+          <p class="service-card__desc">
+            Pembelian dalam jumlah besar dengan harga khusus grosir. Ideal untuk warung, pedagang,
+            atau kebutuhan acara/event.
+          </p>
+          <ul class="service-card__list">
+            <li>Harga Lebih Hemat</li>
+            <li>Minimum Order Fleksibel</li>
+            <li>Berbagai Kategori Produk</li>
+            <li>Negosiasi Harga Tersedia</li>
+          </ul>
+        </div>
+
+        <div class="service-card" id="service-antar">
+          <div class="service-card__icon">🚀</div>
+          <h3 class="service-card__title">Kemudahan Belanja</h3>
+          <p class="service-card__desc">
+            Toko kami dirancang nyaman dan mudah diakses. Produk tersusun rapi sehingga
+            memudahkan Anda menemukan kebutuhan dengan cepat.
+          </p>
+          <ul class="service-card__list">
+            <li>Tata Letak yang Rapi</li>
+            <li>Mudah Ditemukan</li>
+            <li>Parkir Tersedia</li>
+            <li>Akses Mudah</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALERI SECTION ========== -->
+  <section id="galeri" class="section galeri">
+    <div class="container">
+      <div class="section-header" id="galeri-header">
+        <span class="section-tag">Galeri</span>
+        <h2 class="section-title">Lihat <span class="text-accent">Toko Kami</span></h2>
+        <p class="section-desc">Suasana toko yang bersih, rapi, dan nyaman untuk berbelanja.</p>
+      </div>
+
+      <div class="galeri__grid" id="galeri-grid">
+        <div class="galeri__item galeri__item--large" id="galeri-1">
+          <img src="images/luar.png" alt="Eksterior Toko Juminah" loading="lazy" />
+          <div class="galeri__overlay">
+            <span>Tampak Luar Toko</span>
+          </div>
+        </div>
+        <div class="galeri__item" id="galeri-2">
+          <img src="images/dalam.png" alt="Interior Toko Juminah" loading="lazy" />
+          <div class="galeri__overlay">
+            <span>Suasana Dalam Toko</span>
+          </div>
+        </div>
+        <div class="galeri__item" id="galeri-3">
+          <img src="images/dalam.png" alt="Rak Produk Toko Juminah" loading="lazy"
+            style="object-position: right center;" />
+          <div class="galeri__overlay">
+            <span>Rak Produk Lengkap</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== KONTAK SECTION ========== -->
+  <section id="kontak" class="section kontak">
+    <div class="container">
+      <div class="section-header" id="kontak-header">
+        <span class="section-tag">Hubungi Kami</span>
+        <h2 class="section-title">Temukan &amp; <span class="text-accent">Hubungi Kami</span></h2>
+        <p class="section-desc">Kami siap membantu Anda. Kunjungi toko kami atau hubungi langsung.</p>
+      </div>
+
+      <div class="kontak__grid">
+        <div class="kontak__info" id="kontak-info">
+          <div class="info-card" id="info-jam">
+            <div class="info-card__icon">🕐</div>
+            <div class="info-card__content">
+              <h4>Jam Operasional</h4>
+              <p>Senin – Minggu: 07.00 – 21.00 WIB</p>
+            </div>
+          </div>
+          <div class="info-card" id="info-telp">
+            <div class="info-card__icon">📞</div>
+            <div class="info-card__content">
+              <h4>Telepon / WhatsApp</h4>
+              <p><a href="https://wa.me/6288239904788" id="link-telp" target="_blank" rel="noopener">+6288239904788</a>
+              </p>
+            </div>
+          </div>
+          <div class="info-card" id="info-sosmed">
+            <div class="info-card__icon">📱</div>
+            <div class="info-card__content">
+              <h4>Media Sosial</h4>
+              <p>Instagram: <a href="#" id="link-ig">@tokojuminah</a></p>
+            </div>
+          </div>
+          <!-- Tombol WhatsApp langsung -->
+          <a href="https://wa.me/6288239904788?text=Halo%20Toko%20Juminah%2C%20saya%20ingin%20bertanya"
+            class="btn btn--primary btn--wa" id="btn-wa" target="_blank" rel="noopener">
+            💬 Chat WhatsApp Sekarang
+          </a>
+        </div>
+
+        <!-- Formulir Kontak -->
+        <div class="kontak__form-wrap" id="kontak-form-wrap">
+          <form class="kontak__form" id="kontak-form" novalidate>
+            <h3 class="form-title">Kirim Pesan</h3>
+
+            <div class="form-group" id="form-group-nama">
+              <label for="input-nama">Nama Lengkap</label>
+              <input type="text" id="input-nama" name="nama" placeholder="Masukkan nama Anda" required />
+            </div>
+
+            <div class="form-group" id="form-group-telepon">
+              <label for="input-telepon">Nomor Telepon</label>
+              <input type="tel" id="input-telepon" name="telepon" placeholder="Contoh: 0812-3456-7890" />
+            </div>
+
+            <div class="form-group" id="form-group-pesan">
+              <label for="input-pesan">Pesan</label>
+              <textarea id="input-pesan" name="pesan" rows="4" placeholder="Tulis pesan Anda di sini..."
+                required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full" id="btn-submit">
+              Kirim Pesan 📨
+            </button>
+
+            <div class="form-success" id="form-success" hidden>
+              ✅ Pesan berhasil dikirim! Kami akan segera menghubungi Anda.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">🛒 TOKO JUMINAH</span>
+        <p>Toko eceran &amp; grosir terpercaya.<br />Belanja lengkap, harga hemat, pelayanan terbaik.</p>
+      </div>
+
+      <div class="footer__links">
+        <h4>Menu</h4>
+        <a href="#home" id="footer-home">Beranda</a>
+        <a href="#about" id="footer-about">Tentang Kami</a>
+        <a href="#layanan" id="footer-layanan">Layanan</a>
+        <a href="#galeri" id="footer-galeri">Galeri</a>
+        <a href="#kontak" id="footer-kontak">Kontak</a>
+      </div>
+
+      <div class="footer__contact">
+        <h4>Kontak</h4>
+        <p>📍 [Alamat Toko]</p>
+        <p>📞 <a href="tel:+6281234567890" id="footer-telp">+62 812-3456-7890</a></p>
+        <p>📱 <a href="#" id="footer-ig">@tokojuminah</a></p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; 2025 TOKO JUMINAH. Semua hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
